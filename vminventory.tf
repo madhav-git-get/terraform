@@ -33,18 +33,18 @@ output "private_ip" {
   value = data.aws_instance.example.private_ip
 }
 
-output "public_ip" {
-  value = data.aws_instance.example.public_ip
-}
+#output "public_ip" {
+#  value = data.aws_instance.example.public_ip
+#}
 
-output "subnet_id" {
-  value = data.aws_instance.example.subnet_id
-}
+#output "subnet_id" {
+#  value = data.aws_instance.example.subnet_id
+#}
 
-output "vpc_id" {
-  value = data.aws_instance.example.vpc_id
-}
+#output "vpc_id" {
+#  value = data.aws_instance.example.vpc_id
+#}
 
-output "security_group_ids" {
-  value = data.aws_instance.example.security_groups[*].id
-}
+#output "security_group_ids" {
+#  value = data.aws_instance.example.security_groups[*].id
+#}
