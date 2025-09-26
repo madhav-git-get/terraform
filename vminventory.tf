@@ -26,17 +26,21 @@ data "aws_ebs_volume" "attached_volumes" {
 
 
 output "volume_ids" {
-  value = [for v in data.aws_ebs_volume.attached_volumes : v.id]
+  value = [for v in data.aws_ebs_volume.attached_volumes : v.id ] 
+  sensitive   = false
 }
 
 output "volume_sizes" {
   value = [for v in data.aws_ebs_volume.attached_volumes : v.size]
+  sensitive   = false
 }
 
 output "volume_types" {
   value = [for v in data.aws_ebs_volume.attached_volumes : v.type]
+  sensitive   = false
 }
 
 output "volume_azs" {
   value = [for v in data.aws_ebs_volume.attached_volumes : v.availability_zone]
+  sensitive   = false
 }
