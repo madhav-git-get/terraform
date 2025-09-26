@@ -5,7 +5,7 @@ provider "aws" {
 # Fetch EC2 instance by tag
 data "aws_instance" "example" {
   filter {
-    name   = "tag:Owner"
+    name   = "tag:owner"
     values = ["Madhav"]
   }
 
