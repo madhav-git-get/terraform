@@ -9,7 +9,6 @@ data "aws_instance" "example" {
     values = ["Madhav"]
   }
 
-  most_recent = true
 }
 
 output "instance_id" {
