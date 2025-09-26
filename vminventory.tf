@@ -22,7 +22,6 @@ output "instance_name" {
 data "aws_ebs_volume" "attached_volumes" {
   for_each = toset(data.aws_instance.example.ebs_block_device[*].volume_id)
 
-  volume_id = each.value
 }
 
 
