@@ -15,6 +15,10 @@ output "instance_id" {
   value = data.aws_instance.example.id
 }
 
+output "private_ip" {
+  value = data.aws_instance.example.private_ip
+}
+
 # Fetch volume(s) attached to the instance
 data "aws_ebs_volume" "attached" {
   filter {
@@ -29,9 +33,7 @@ output "volume_id" {
 }
 
 
-output "private_ip" {
-  value = data.aws_instance.example.private_ip
-}
+
 
 #output "public_ip" {
 #  value = data.aws_instance.example.public_ip
